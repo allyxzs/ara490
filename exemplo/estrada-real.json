@@ -1,0 +1,104 @@
+{
+  "titulo": "Estrada Real — de Belo Horizonte a Tiradentes",
+  "velocidade_kmh": 70,
+  "paradas": [
+    {
+      "nome": "Belo Horizonte",
+      "lat": -19.9167,
+      "lon": -43.9345,
+      "dia": 1,
+      "notas": "saída cedo, tanque cheio"
+    },
+    {
+      "nome": "Ouro Preto",
+      "lat": -20.3856,
+      "lon": -43.5035,
+      "dia": 1,
+      "notas": "ladeiras: sapato fechado"
+    },
+    {
+      "nome": "Mariana",
+      "lat": -20.3786,
+      "lon": -43.4168,
+      "dia": 2,
+      "notas": "centro histórico a pé"
+    },
+    {
+      "nome": "Congonhas",
+      "lat": -20.5019,
+      "lon": -43.8589,
+      "dia": 3,
+      "notas": "profetas de Aleijadinho"
+    },
+    {
+      "nome": "São João del-Rei",
+      "lat": -21.1356,
+      "lon": -44.2617,
+      "dia": 3,
+      "notas": "chegar antes do sino das seis"
+    },
+    {
+      "nome": "Tiradentes",
+      "lat": -21.1108,
+      "lon": -44.1744,
+      "dia": 4,
+      "notas": "dia de folga, sem pressa"
+    }
+  ],
+  "orcamento": [
+    {
+      "categoria": "hospedagem",
+      "valor": 960
+    },
+    {
+      "categoria": "alimentação",
+      "valor": 720
+    },
+    {
+      "categoria": "transporte",
+      "valor": 540
+    },
+    {
+      "categoria": "passeios",
+      "valor": 380
+    },
+    {
+      "categoria": "imprevistos",
+      "valor": 200
+    }
+  ],
+  "checklist": [
+    {
+      "item": "documentos e CNH",
+      "feito": true
+    },
+    {
+      "item": "reserva da hospedagem",
+      "feito": true
+    },
+    {
+      "item": "revisão do carro",
+      "feito": true
+    },
+    {
+      "item": "troco para pedágio",
+      "feito": true
+    },
+    {
+      "item": "mapa offline baixado",
+      "feito": true
+    },
+    {
+      "item": "remédios de uso contínuo",
+      "feito": false
+    },
+    {
+      "item": "carregador do celular",
+      "feito": false
+    },
+    {
+      "item": "lanche de estrada",
+      "feito": false
+    }
+  ]
+}
