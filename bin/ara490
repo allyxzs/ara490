@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Lançador do ARA 490 Roteiro (sem instalar nada)."""
+import sys
+
+sys.dont_write_bytecode = True  # sem __pycache__ na cópia local
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from roteiro.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
